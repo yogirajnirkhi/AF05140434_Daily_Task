@@ -1,1 +1,11 @@
+WAP to accept a number from the user if number is even find out the square 
 
+WAP to accept a number from the user if number is positive then find out the cube and if number is negative find square
+
+WAP to accept a number from the user and check it is positive negative neutral
+
+switch case WAP accept marks of 5 subject and find out the grade(calculate) display the output
+
+nested WAP age and gender from the user and display the output accord to condition
+ 1 age below 60 rate of interest 5%
+ 2 above 50 male 9% female 9.5%
